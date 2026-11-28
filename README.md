@@ -7,7 +7,8 @@ equipo. El staff accede a todos los jugadores.
 
 **Tarea final · Módulo 8 · Máster en Python Avanzado aplicado al Deporte** — Tiago Cigliuti
 
-- **App publicada:** _(enlace de Streamlit Community Cloud)_
+- **App publicada:** https://app-m8.streamlit.app/
+- **Código:** https://github.com/TiagoCigliuti/app_M8
 - **Acceso staff:** usuario `admin` · contraseña `admin` (ve a todos los jugadores)
 - **Acceso jugador (demo):** usuario `J09` · contraseña `2PDfKp9f` (ve solo sus datos)
 
