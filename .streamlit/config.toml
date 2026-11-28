@@ -1,0 +1,31 @@
+# Configuración de la app (Streamlit lee este archivo al arrancar)
+
+[client]
+# Ocultamos el menú automático de la carpeta pages/: usamos un menú propio
+# (controllers/menu_controller.py) que solo aparece después del login.
+showSidebarNavigation = false
+toolbarMode = "minimal"
+
+[theme]
+# Colores del club: negro y amarillo. Contenido claro (se lee e imprime mejor).
+base = "light"
+primaryColor = "#141414"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F4F4"
+textColor = "#141414"
+font = "sans-serif"
+baseRadius = "small"
+chartCategoricalColors = ["#FFCB04", "#141414", "#8A8A8A", "#B38F00", "#4D4D4D"]
+
+[theme.sidebar]
+backgroundColor = "#141414"
+secondaryBackgroundColor = "#262626"
+textColor = "#FFFFFF"
+primaryColor = "#FFCB04"
+linkColor = "#FFCB04"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Configuración local (no se sube: no tiene secretos, pero es buena práctica)
+.env
+.streamlit/secrets.toml
+
+# Material de revisión (no forma parte de la app)
+revision/
